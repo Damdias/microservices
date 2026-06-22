@@ -1,0 +1,6 @@
+@kafka_HostAddress = http://localhost:5189
+
+GET {{kafka_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
